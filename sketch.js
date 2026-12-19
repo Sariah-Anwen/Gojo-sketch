@@ -1,3 +1,4 @@
+size(500, 600);
 /**
  * Started 11/20/26 and finished 11/23/26
  * This is Satoru Gojo from Jujutsu Kaisen
@@ -7,7 +8,7 @@
  * Tool? Yep
  * Did you call the ref stupid 7 times? Yep. 
 */
-size(500, 600);
+
 background(41, 41, 41);//Stuff
 translate(-17,0);//More stuff
 
@@ -1066,4 +1067,6 @@ translate(-17,0);//More stuff
     fill(255, 255, 255);
     textSize(16);
     text("Sariah Ike", 25, 576, 200, 200);
+//}//The only thing I know how to do besides using vertexes: Text
+
 //}//The only thing I know how to do besides using vertexes: Text

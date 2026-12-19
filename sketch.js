@@ -7,7 +7,7 @@
  * Tool? Yep
  * Did you call the ref stupid 7 times? Yep. 
 */
-size(700, 700);
+size(500, 600);
 background(41, 41, 41);//Stuff
 translate(-17,0);//More stuff
 

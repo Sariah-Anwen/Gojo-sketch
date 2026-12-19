@@ -1,14 +1,22 @@
-size(500, 600);         
-background(41, 41, 41);
-angleMode(DEGREES);      
-translate(-17, 0);
+/**
+ * Started 11/20/26 and finished 11/23/26
+ * This is Satoru Gojo from Jujutsu Kaisen
+ * I changed the color to greyscale just because I thought it looked cool (and because my sister is so annoyingly convincing sometimes lol)
+ * Reference from pinterest 
+ * The way I use a tool: I use it, and then fix everything by hand
+ * Tool? Yep
+ * Did you call the ref stupid 7 times? Yep. 
+*/
+
+size(500, 600);
+background(41, 41, 41);//Stuff
+translate(-17,0);//More stuff
 
 //{
     pushMatrix();
         scale(1.10);
         translate(-2, -71);
         rotate(1.83);
-
         //Neck
         beginShape();
             fill(196, 196, 196);

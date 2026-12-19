@@ -16,7 +16,7 @@ translate(-17,0);//More stuff
     pushMatrix();
         scale(1.10);
         translate(-2, -71);
-        rotate(1.83);
+        rotate(radians(1.83));
         //Neck
         beginShape();
             fill(196, 196, 196);
